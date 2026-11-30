@@ -15,6 +15,7 @@ Did the agent really get better or did it just get lucky?
 
 ### The Plan 
 | Phase | When | You will | You finish with | 
+| --- | ---- | ---- | ----- |
 | Evaluate | Weeks 1 to 2 | Learn LLMs and APIs, build a coding agent | An agent that fixes small bugs and saves traces |
 |Evaluate| Next 2 weeks | Build tasks, measure a baseline, study failures | Pass rate, cost, steps and a list of failure types |
 | Optimize | Last 2 weeks | Change instructions, test each change | A report saying what improved and what did not |
